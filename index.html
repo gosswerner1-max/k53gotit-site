@@ -6,10 +6,13 @@
 <title>K53 GotIt: practise the K53 learner's licence test offline</title>
 <meta name="description" content="K53 GotIt is an Android app for practising the South African learner's licence computerised test (Codes 1, 2 and 3). Works offline, no sign-up, no ads.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-<meta name="theme-color" content="#0a6b4b" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#101714" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#007749" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1511" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://k53gotit.co.za/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/favicon-180.png">
+<link rel="preload" href="/assets/fonts/montserrat-black.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="K53 GotIt">
@@ -52,7 +55,7 @@
 <a class="skip" href="#main">Skip to the content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/"><img src="/favicon.svg" alt="" width="32" height="32">K53 GotIt</a>
+    <a class="brand" href="/"><img src="/favicon.svg" alt="" width="36" height="36">K53 GotIt</a>
     <nav class="nav" aria-label="Main"><a href="/" aria-current="page">Home</a><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
   </div>
 </header>
@@ -61,14 +64,16 @@
 <section class="hero">
   <div class="wrap">
     <div>
+      <div class="hero-mark"><img src="/assets/icon-192.webp" alt="K53 GotIt app icon" width="72" height="72"><span>Android app for Codes 1, 2 and 3</span></div>
       <h1>Practise your K53 learner's licence test on your phone</h1>
       <p class="lead">K53 GotIt is an Android app for practising the South African learner's licence computerised test, for Codes 1, 2 and 3. Once it is installed it works offline, so you can study anywhere without data.</p>
       <div class="cta-row">
         <!-- PLAY-BUTTON-START: the one place to change when the Google Play listing is live.
-             Replace the whole <span> below with:
-             <a class="btn" href="PASTE-THE-GOOGLE-PLAY-LINK-HERE">Get it on Google Play</a>
-             (Also change the sentence under the buttons, "The Google Play listing is on its way.") -->
-        <span class="btn btn-disabled" role="note">Google Play link coming soon</span>
+             Replace the whole <span class="play play-soon"> block below with:
+             <a class="play" href="PASTE-THE-GOOGLE-PLAY-LINK-HERE"><span class="play-mark" aria-hidden="true"></span><span class="play-text"><strong>Get it on Google Play</strong></span></a>
+             (or Google's official badge, following Google's badge rules).
+             Also change the sentence under the steps, "The Google Play listing is on its way." -->
+        <span class="play play-soon" role="note"><span class="play-mark" aria-hidden="true"></span><span class="play-text"><strong>Get it on Google Play</strong><small>Link coming soon</small></span></span>
         <!-- PLAY-BUTTON-END -->
         <a class="btn btn-ghost" href="#how">How it works</a>
       </div>
@@ -76,10 +81,8 @@
         <li>Works offline</li><li>No sign-up</li><li>No ads</li><li>No analytics</li><li>R29.99 once-off unlock</li>
       </ul>
     </div>
-    <div class="signs" aria-hidden="true">
-      <img src="/assets/speed-60.svg" alt="" width="200" height="200">
-      <img src="/assets/stop-sign.svg" alt="" width="200" height="200">
-      <img src="/assets/no-entry.svg" alt="" width="200" height="200">
+    <div class="phone-stage">
+      <figure class="phone tilt"><img src="/assets/app-home.webp" alt="The K53 GotIt home screen: your licence code, the unlock card and the practice test list." width="520" height="1125" fetchpriority="high"></figure>
     </div>
   </div>
 </section>
@@ -96,10 +99,35 @@
   </div>
 </section>
 
+<section class="codes" id="codes" aria-labelledby="codes-h">
+  <div class="wrap">
+    <div class="helper">
+      <h2 id="codes-h">Not sure which code to study for?</h2>
+      <p>In South Africa, learner's licences use Codes 1, 2 and 3. Here is how they match the driving licence you want:</p>
+      <div class="code-grid">
+        <div class="code-tile"><h3><span class="code-pill">Code 1</span></h3><p>Motorcycles, motor tricycles, and quadricycles</p><p class="match">(for driving licence A1 or A)</p></div>
+        <div class="code-tile"><h3><span class="code-pill">Code 2</span></h3><p>Light motor vehicles up to 3,500&nbsp;kg, such as cars, bakkies, SUVs, and minibuses</p><p class="match">(for driving licence B or EB, often called old "Code 8")</p></div>
+        <div class="code-tile"><h3><span class="code-pill">Code 3</span></h3><p>Heavy motor vehicles over 3,500&nbsp;kg, such as trucks and buses</p><p class="match">(for driving licence C1, C, EC1, or EC, often called old "Code 10" and "Code 14")</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="see-h">
+  <div class="wrap">
+    <h2 id="see-h">See inside the app</h2>
+    <div class="shots" tabindex="0" aria-label="Three app screens, scroll sideways to see them all">
+      <figure><div class="phone"><img src="/assets/app-sign.webp" alt="A road sign question: what does this warning sign tell you? Three answers to choose from." width="400" height="866" loading="lazy"></div><figcaption>Road sign questions</figcaption></figure>
+      <figure><div class="phone"><img src="/assets/app-review.webp" alt="The review screen: the correct answer is marked, with a Why this is right explanation underneath." width="400" height="866" loading="lazy"></div><figcaption>The reason after every answer</figcaption></figure>
+      <figure><div class="phone"><img src="/assets/app-results.webp" alt="The result screen: your score for rules of the road, road signs and vehicle controls, each with its pass mark." width="400" height="866" loading="lazy"></div><figcaption>Your result, section by section</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <section aria-labelledby="format-h">
   <div class="wrap">
     <h2 id="format-h">The test format the app practises</h2>
-    <p>Each mock test in the app has 64 questions in three sections, with a 60 minute timer. Every section has its own pass mark.</p>
+    <p>Each mock test in the app has 64 questions in three sections. Every section has its own pass mark.</p>
     <table>
       <caption class="small">Test format used in K53 GotIt</caption>
       <thead><tr><th scope="col">Section</th><th scope="col" class="num">Questions</th><th scope="col" class="num">Pass mark</th></tr></thead>
@@ -107,19 +135,22 @@
         <tr><th scope="row">Rules of the road</th><td class="num">28</td><td class="num">22</td></tr>
         <tr><th scope="row">Road signs</th><td class="num">28</td><td class="num">23</td></tr>
         <tr><th scope="row">Vehicle controls</th><td class="num">8</td><td class="num">6</td></tr>
-        <tr><th scope="row">Whole test, 60 minutes</th><td class="num">64</td><td class="num">per section</td></tr>
+        <tr><th scope="row">Whole test</th><td class="num">64</td><td class="num">per section</td></tr>
       </tbody>
     </table>
-    <div class="note"><strong>Practice only.</strong> The app practises this format. It is not the official test, and doing well in the app does not promise a pass on the day.</div>
+    <div class="note"><strong>Built to get you test-ready around the exact South African K53 learner's test format.</strong> Every mock test follows the format in the table above.</div>
   </div>
 </section>
 
-<section aria-labelledby="learn-h">
+<section class="band" aria-labelledby="learn-h">
   <div class="wrap">
     <h2 id="learn-h">Learn the reason, not just the answer</h2>
-    <div class="grid two">
-      <div class="card accent"><h3>Questions we wrote ourselves</h3><p>Every question is written by us from the official NaTIS learner manuals and the National Road Traffic Regulations. Every answer comes with a short explanation of why it is correct.</p></div>
-      <div class="card accent"><h3>Found a mistake?</h3><p>Rules and signs change, and we can make mistakes too. On the review screen, tap Report a question or translation. It opens your own email app with the question and language already filled in. You choose whether to send it. More on the <a href="/support">Support page</a>.</p></div>
+    <div class="split">
+      <div class="grid">
+        <div class="card accent"><h3>Questions we wrote ourselves</h3><p>Every question is written by us from the official NaTIS learner manuals and the National Road Traffic Regulations. Every answer comes with a short explanation of why it is correct.</p></div>
+        <div class="card accent"><h3>Found a mistake?</h3><p>Rules and signs change, and we can make mistakes too. On the review screen, tap Report a question or translation. It opens your own email app with the question and language already filled in. You choose whether to send it. More on the <a href="/support">Support page</a>.</p></div>
+      </div>
+      <figure class="scene-card"><img src="/assets/app-scene.webp" alt="A road situation seen from above: a four-way stop with four lettered vehicles A, B, C and D." width="640" height="449" loading="lazy"><figcaption>Road situations seen from above, with lettered vehicles, from inside the app.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -132,12 +163,12 @@
   </div>
 </section>
 
-<section aria-labelledby="price-h">
+<section class="band" aria-labelledby="price-h">
   <div class="wrap">
     <h2 id="price-h">Free to start, R29.99 once</h2>
     <div class="grid two">
       <div class="card"><h3>Free</h3><p class="price">R0</p><ul class="tick"><li>One full 64-question practice test</li><li>Sample notes</li><li>No sign-up</li></ul></div>
-      <div class="card"><h3>Full unlock</h3><p class="price">R29.99 <small>once-off</small></p><ul class="tick"><li>The full question bank and unlimited mock tests</li><li>Paid through Google Play</li><li>Google Play shows the final price when you buy, and collects and handles South African VAT on digital app purchases</li></ul></div>
+      <div class="card unlock"><h3>Full unlock</h3><p class="price">R29.99 <small>once-off</small></p><ul class="tick"><li>The full question bank and unlimited mock tests</li><li>Paid through Google Play</li></ul></div>
     </div>
   </div>
 </section>
@@ -146,7 +177,7 @@
   <div class="wrap">
     <h2 id="priv-h">Your data stays on your phone</h2>
     <p>There is no account to make. The app has no ads and no analytics. Your progress, your language choice and your purchase unlock are stored on your phone only. Read the full <a href="/privacy">Privacy Policy</a> or see how to <a href="/data-deletion">delete your data</a>.</p>
-    <p class="small">K53 GotIt is not affiliated with or endorsed by the Department of Transport, NaTIS or the RTMC.</p>
+    <p class="small">We write our own questions from the learner's manuals and the National Road Traffic Regulations.</p>
   </div>
 </section>
 
@@ -155,7 +186,7 @@
   <div class="wrap">
     <nav aria-label="Footer"><a href="/">Home</a><a href="/support">Support</a><a href="/privacy">Privacy Policy</a><a href="/data-deletion">Data Deletion</a><a href="/terms">Terms</a></nav>
     <p>K53 GotIt is made by IPE Projects (Pty) Ltd, South Africa. Support: <a href="mailto:support@k53gotit.co.za">support@k53gotit.co.za</a></p>
-    <p>K53 GotIt is not affiliated with or endorsed by the Department of Transport, NaTIS or the RTMC. It is a practice app and does not replace the official learner's licence test.</p>
+    <p>K53 GotIt is an independent app, not affiliated with the Department of Transport, NaTIS or the RTMC.</p>
   </div>
 </footer>
 </body>
