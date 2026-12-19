@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /preview-*
 
 Sitemap: https://k53gotit.co.za/sitemap.xml
